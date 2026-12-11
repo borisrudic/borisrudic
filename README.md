@@ -46,14 +46,6 @@ A Java Swing desktop application for airport management, flight scheduling, and 
 
 **Technologies:** Java, Swing, AWT
 
-### [CLI Tic-Tac-Toe](https://github.com/borisrudic/CLI-Tic-Tac-Toe)
-
-A lightweight command-line Tic-Tac-Toe game featuring single-player and two-player modes.
-
-**Key concepts:** Procedural programming, game logic, algorithms, and command-line interfaces.
-
-**Technologies:** C#, .NET
-
 ## Education
 
 **School of Electrical Engineering (ETF)**  

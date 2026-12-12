@@ -39,13 +39,29 @@ I use this GitHub profile to showcase my academic and personal projects, explore
 
 ## Featured Projects
 
-### [GUI Air Traffic Simulator](https://github.com/borisrudic/GUI-Air-Traffic-Simulator)
+### [Air Traffic Simulator](https://github.com/borisrudic/air-traffic-simulator)
 
 A Java Swing desktop application for airport management, flight scheduling, and interactive air traffic simulation.
 
 **Key concepts:** Object-oriented programming, multithreading, event-driven programming, modular architecture, GUI development, and CSV/JSON data persistence.
 
 **Technologies:** Java, Swing, AWT
+
+### [N-Queens Visualizer](https://github.com/borisrudic/n-queens-visualizer)
+
+A C# Windows Forms application that solves the N-Queens problem using recursive backtracking and displays every solution on a chessboard.
+
+**Key concepts:** Recursion, backtracking, algorithm visualization, and GUI development.
+
+**Technologies:** C#, .NET, Windows Forms
+
+### [Webshop](https://github.com/borisrudic/webshop)
+
+A full-stack e-commerce web application built with Vue.js, Express.js, and PostgreSQL.
+
+**Key concepts:** Full-stack web development, frontend and backend integration, and relational databases.
+
+**Technologies:** JavaScript, Vue.js, Node.js, Express.js, PostgreSQL
 
 ## Education
 

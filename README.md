@@ -66,4 +66,4 @@ Academic interests in Computer Science and Software Engineering.
 
 [![GitHub](https://img.shields.io/badge/GitHub-borisrudic-181717?style=for-the-badge&logo=github)](https://github.com/borisrudic)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/borisrudic/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-borisrudic-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/borisrudic/)
